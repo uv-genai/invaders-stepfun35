@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "invader-stepfun"
+version = "0.1.0"
+description = "Space Invaders clone using pygame-ce"
+requires-python = ">=3.14"
+dependencies = ["pygame-ce"]
+
+[project.optional-dependencies]
+dev = [
+    "mypy>=1.19.1",
+    "ruff>=0.15.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["invader_stepfun"]
+include = [
+    "invader_stepfun/assets/*.png",
+    "invader_stepfun/assets/sounds/*.wav",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.1",
+    "ruff>=0.15.0",
+]
+
+[project.scripts]
+invaders = "invader_stepfun.main:main"
