@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "invader-stepfun"
-version = "0.1.0"
+version = "0.2.0"
 description = "Space Invaders clone using pygame-ce"
 requires-python = ">=3.14"
 dependencies = ["pygame-ce"]
