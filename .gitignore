@@ -1,0 +1,90 @@
+#g Byte-compiled / optimized / DLL files
+# Byte-compiled / optimized / DLL files
+__pycache__/
+**/*.py[cod]
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+# Usually these files are written by a python script from a template
+# before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-line.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Sphinx documentation
+docs/_build/
+sphinx-doc/build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython History and Notebook's local storage
+.ipython/
+.jupyter/
+.mozilla/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+share/
+*.venv
+.direnv/
+
+# Miscellaneous
+.DS_Store # macOS system files
+.project
+.idea/ # JetBrains IDEs
+.vscode/ # VS Code
+secrets.toml # Streamlit secrets
+.ruff_cache/ # Ruff linter
+.mypy_cache/ # Mypy type checker
+.dmypy.json
+dmypy.json
+.env # environment variables
+.flaskenv # Flask environment variables
+
